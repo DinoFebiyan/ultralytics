@@ -20,6 +20,7 @@ build
 env/
 venv/
 ENV/
+yolo11-env/
 .idea
 .vscode
 *.swp
@@ -29,7 +30,7 @@ ENV/
 # Project specific
 *.log
 benchmarks.log
-runs/
+temp_upload_*.jpg
 
 # Dependencies
 node_modules/
